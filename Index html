@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>M'sieur — Liens</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #0a0a0a;
+      color: #f0ece4;
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    /* Logo / Nom */
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 2.6rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #C4922A;
+      margin-bottom: 4px;
+    }
+
+    .brand-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 0.78rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 36px;
+    }
+
+    /* Séparateur or */
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: #C4922A;
+      margin-bottom: 36px;
+      opacity: 0.6;
+    }
+
+    /* Tagline */
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      color: #c8bfa8;
+      text-align: center;
+      line-height: 1.7;
+      margin-bottom: 44px;
+      padding: 0 8px;
+    }
+
+    /* Boutons liens */
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 16px 22px;
+      border: 1px solid #2a2a2a;
+      background: #111111;
+      color: #f0ece4;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: border-color 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+
+    .link-btn:hover {
+      border-color: #C4922A;
+      background: #161209;
+    }
+
+    .link-btn .icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      width: 22px;
+      text-align: center;
+    }
+
+    .link-btn .label {
+      flex: 1;
+    }
+
+    .link-btn .arrow {
+      color: #C4922A;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    /* Bouton WhatsApp mis en avant */
+    .link-btn.primary {
+      border-color: #C4922A;
+      background: #120e04;
+    }
+
+    .link-btn.primary .label {
+      color: #C4922A;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 52px;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #3a3a3a;
+    }
+
+    .footer span {
+      color: #C4922A;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="brand-name">M'sieur</div>
+    <div class="brand-sub">Maison de couture · Yaoundé · Cameroun</div>
+    <div class="divider"></div>
+
+    <p class="tagline">
+      L'art du sur-mesure africain,<br>
+      façonné avec exigence.<br>
+      Livraison partout dans le monde 🌍
+    </p>
+
+    <div class="links">
+
+      <a class="link-btn primary" href="https://wa.me/237671537206" target="_blank">
+        <span class="icon">📲</span>
+        <span class="label">Commander via WhatsApp</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn" href="https://www.facebook.com/share/1Goj..." target="_blank">
+        <span class="icon">📘</span>
+        <span class="label">Facebook</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn" href="https://www.tiktok.com/@msieurofficiel" target="_blank">
+        <span class="icon">🎵</span>
+        <span class="label">TikTok</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn" href="https://www.instagram.com/msieurofficiel" target="_blank">
+        <span class="icon">📸</span>
+        <span class="label">Instagram</span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="link-btn" href="https://wa.me/237695926838" target="_blank">
+        <span class="icon">📞</span>
+        <span class="label">Autre contact WhatsApp</span>
+        <span class="arrow">→</span>
+      </a>
+
+    </div>
+
+    <div class="footer">© 2026 <span>M'sieur</span> · @msieurofficiel</div>
+
+  </div>
+</body>
+</html>
